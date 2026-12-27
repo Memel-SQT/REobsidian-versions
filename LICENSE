@@ -1,0 +1,72 @@
+REobsidian — Licence d'utilisation
+Copyright (c) 2026 Memel-SQT. Tous droits réservés.
+
+En bref : REobsidian est gratuit pour tout le monde, pour un usage privé.
+Il est interdit de le modifier et d'en faire un usage commercial.
+Ce résumé ne remplace pas les articles ci-dessous.
+
+1. Propriété
+Le logiciel REobsidian, comprenant notamment son code source, ses fichiers
+binaires, sa documentation, son logo et son identité visuelle (ci-après « le
+Logiciel »), est la propriété exclusive de Memel-SQT (ci-après « le
+Titulaire »). Le Logiciel n'est ni un logiciel libre, ni un logiciel open source.
+
+2. Ce qui est permis
+Toute personne peut, gratuitement et sans demander d'autorisation, télécharger,
+installer et utiliser les versions officielles du Logiciel, sur autant
+d'appareils qu'elle le souhaite, pour son usage privé et non commercial.
+Personnaliser le Logiciel avec ce qu'il prévoit lui-même (réglages, thèmes,
+modèles, raccourcis) n'est pas le modifier.
+
+3. Usage commercial interdit
+Est un usage commercial toute utilisation du Logiciel dans le cadre d'une
+activité professionnelle ou destinée à procurer un revenu ou un avantage
+commercial, à soi ou à un tiers, notamment :
+  a) l'utiliser dans une entreprise, ou pour le travail d'un client ;
+  b) le vendre, le louer, ou faire payer l'accès au Logiciel ;
+  c) l'inclure dans un produit ou un service, payant ou non.
+
+4. Autres interdictions
+Il est également interdit :
+  a) de modifier, adapter ou traduire le Logiciel, ou de créer des œuvres
+     dérivées à partir de tout ou partie de celui-ci ;
+  b) de redistribuer ou de publier le Logiciel ; pour le partager, il suffit
+     de donner l'adresse de sa page officielle ;
+  c) de décompiler ou désassembler le Logiciel, hors des cas expressément
+     autorisés par la loi ;
+  d) de supprimer ou modifier les mentions de propriété, de copyright ou de
+     licence.
+
+5. Autorisation particulière
+Le Titulaire peut accorder par écrit une autorisation différente. Les
+interdictions de la présente licence ne s'appliquent pas au Titulaire.
+
+6. Vos documents
+Les notes, bases de données et fichiers créés avec le Logiciel appartiennent à
+leurs auteurs. Le Titulaire n'a aucun droit dessus.
+
+7. Code source
+Le code source n'est pas public. Y avoir accès ne donne aucun droit de le
+copier, de le modifier ou de le diffuser.
+
+8. Composants tiers
+Le Logiciel intègre des composants de tiers distribués sous leurs propres
+licences, listés dans THIRD_PARTY_LICENSES.html, THIRD_PARTY_GRAMMARS.md et le
+dossier « licences ». Pour ces composants, seules leurs licences s'appliquent ;
+rien dans la présente licence ne limite les droits qu'elles accordent.
+
+9. Absence de garantie
+Le Logiciel est fourni « en l'état », sans garantie d'aucune sorte. Dans les
+limites permises par la loi, le Titulaire ne pourra être tenu responsable
+d'aucun dommage résultant de l'utilisation ou de l'impossibilité d'utiliser le
+Logiciel, y compris la perte de données.
+
+10. Fin des droits
+Le droit d'usage prend fin automatiquement en cas de manquement à la présente
+licence. La personne concernée doit alors cesser toute utilisation et supprimer
+toutes ses copies du Logiciel. Ses documents restent à elle.
+
+11. Droit applicable
+La présente licence est régie par le droit français. Elle ne retire aucun droit
+que la loi accorde aux consommateurs. En cas de différence entre les versions
+française et anglaise, la version française l'emporte.
